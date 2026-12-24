@@ -6,6 +6,7 @@ Hier liegen die Schritte, Befehle und Dateien zu den Videos vom Kanal [Homelab f
 |---|---|
 | Offline-Wikipedia mit Kiwix | [offline-wikipedia](offline-wikipedia) |
 | Werbefilter mit Unbound (OPNsense oder neben der FRITZ!Box) | [unbound-werbefilter](unbound-werbefilter) |
+| OPNsense installieren und die sieben Fallen | [opnsense-installieren](opnsense-installieren) |
 
 Eigene Projekte:
 
